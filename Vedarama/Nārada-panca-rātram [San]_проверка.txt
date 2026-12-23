@@ -1,0 +1,77 @@
+Книга: Nārada-panca-rātram [San]
+Адрес: https://vedarama.com/st/books/narpanc-san
+Страниц сайта: 65; заголовков: 66; текстов: 0; картинок: 0
+Глав по MCP: 5
+Букв в исходнике: 295137; в .md: 295137
+Первый заголовок: Nārada-panca-rātram [San]
+Последний заголовок: Adhyāyaḥ 11
+
+ЗАМЕЧАНИЙ НЕТ.
+
+Оглавление выгрузки:
+Nārada-panca-rātram [San]
+  (1) prathamaika-rātre
+  (1.1) prathamaika-rātre prathamo 'dhyāyaḥ
+  (1.2) prathamaika-rātre dvitīyo 'dhyāyaḥ
+  (1.3) prathamaika-rātre tṛtīyo 'dhyāyaḥ
+  (1.4) prathamaika-rātre caturtho 'dhyāyaḥ
+  (1.5) prathamaika-rātre pañcamo 'dhyāyaḥ
+  (1.6) prathamaika-rātre ṣaṣṭho 'dhyāyaḥ
+  (1.7) prathamaika-rātre saptamo 'dhyāyaḥ
+  (1.8) prathamaika-rātre aṣṭamo 'dhyāyaḥ
+  (1.9) prathamaika-rātre navamo 'dhyāyaḥ
+  (1.10) prathamaika-rātre daśamo 'dhyāyaḥ
+  (1.11) prathamaika-rātre ekādaśo 'dhyāyaḥ
+  (1.12) prathamaika-rātre dvādaśo 'dhyāyaḥ
+  (1.13) prathamaika-rātre trayodaśo 'dhyāyaḥ
+  (1.14) prathamaika-rātre caturdaśo 'dhyāyaḥ
+  (1.15) prathamaika-rātre pañcadaśo 'dhyāyaḥ
+  (2) dvitīya-rātre
+  (2.1) dvitīya-rātre prathamo 'dhyāyaḥ
+  (2.2) dvitīya-rātre dvitīyo 'dhyāyaḥ
+  (2.3) dvitīya-rātre tṛtīyo 'dhyāyaḥ
+  (2.4) dvitīya-rātre caturtho 'dhyāyaḥ
+  (2.5) dvitīya-rātre pañcamo 'dhyāyaḥ
+  (2.6) dvitīya-rātre ṣaṣṭo' dhyāyaḥ
+  (2.7) dviṭiya-rātre saptamo 'dhyāyaḥ
+  (2.8) dvitīya-rātre 'ṣṭamo 'dhyāyaḥ
+  Tṛtīya-rātram
+  Adhyāyaḥ 1
+  Adhyāyaḥ 2
+  Adhyāyaḥ 3
+  Adhyāyaḥ 4
+  Adhyāyaḥ 5
+  Adhyāyaḥ 6
+  Adhyāyaḥ 7
+  Adhyāyaḥ 8
+  Adhyāyaḥ 9
+  Adhyāyaḥ 10
+  Adhyāyaḥ 11
+  Adhyāyaḥ 12
+  Adhyāyaḥ 13
+  Adhyāyaḥ 14
+  Adhyāyaḥ 15
+  Caturtha-rātram
+  Adhyāyaḥ 1
+  Adhyāyaḥ 2
+  Adhyāyaḥ 3
+  Adhyāyaḥ 4
+  Adhyāyaḥ 5
+  Adhyāyaḥ 6
+  Adhyāyaḥ 7
+  Adhyāyaḥ 8
+  Adhyāyaḥ 9
+  Adhyāyaḥ 10
+  Adhyāyaḥ 11
+  Pañcama-rātram
+  Adhyāyaḥ 1
+  Adhyāyaḥ 2
+  Adhyāyaḥ 3
+  Adhyāyaḥ 4
+  Adhyāyaḥ 5
+  Adhyāyaḥ 6
+  Adhyāyaḥ 7
+  Adhyāyaḥ 8
+  Adhyāyaḥ 9
+  Adhyāyaḥ 10
+  Adhyāyaḥ 11

@@ -1,0 +1,333 @@
+Книга: Harivamśa [San]
+Адрес: https://vedarama.com/st/books/hariv-san
+Страниц сайта: 321; заголовков: 322; текстов: 0; картинок: 0
+Глав по MCP: 3
+Букв в исходнике: 1482543; в .md: 1482543
+Первый заголовок: Harivamśa [San]
+Последний заголовок: atha pañcastriṁṣadadhikaśatatamo'dhyāyaḥ - harivaṁśaśravaṇaphalaṁ mabhārātasamāptiśca
+
+ЗАМЕЧАНИЙ НЕТ.
+
+Оглавление выгрузки:
+Harivamśa [San]
+  Harivamśa Parva
+  prathamo'dhyāyaḥ - ādisargakathanam
+  dvitīyo'dhyāyaḥ - dakṣotpattikathanam
+  tṛtīyo'dhyāyaḥ - marututpattikathanam
+  caturtho'dhyāyaḥ - pṛthūpākhyānam
+  pañcamo'dhyāyaḥ - pṛthūpākhyānam
+  ṣaṣṭho'dhyāyaḥ - pṛthūpākhyānam
+  saptamo'dhyāyaḥ - manvantaravarṇanam
+  aṣṭamo'dhyāyaḥ - manvantaragaṇanāyām
+  navamo'dhyāyaḥ - vaivasvatotpattiḥ
+  daśamo'dhāyaḥ - ailotpattivarṇanaṁ
+  ekādaśo'dhyāyaḥ - dhundhuvadhaḥ
+  dvādaśo'dhyāyaḥ - gālavotpattiḥ
+  trayodaśo'dhyāyaḥ - triśaṅkucaritaṁ
+  caturdaśo'dhyāyaḥ - sagarotpattiḥ
+  pañcadaśo'dhyāyaḥ - ādityasya vaṁśānukīrtanam
+  ṣoḍaśo'dhyāyaḥ - śrāddhakalpaprasaṅgaḥ
+  saptadaśo.dhyāyaḥ - pitṛkalpaḥ - 1
+  aṣṭādaśo'dhyāyaḥ - pitṛkalpaḥ - 2
+  ekonaviṁśo'dhyāyaḥ - pitṛkalpaḥ - 3
+  viṁśo'dhyāyaḥ - pūjanīyopākhyānam caṭakākhyānam - 4
+  ekaviṁśo'dhyāyaḥ - pitṛkalpaḥ - 5
+  dvāviṁśo'dhyāyaḥ - pitṛkalpaḥ - 6
+  trayoviṁśo'dhyāyaḥ - pitṛkalpaḥ - 7
+  caturviṁśo'dhyāyaḥ - pitṛkalpaḥ - 8
+  pañcaviṁśo'dhyāyaḥ - somotpattivarṇanam
+  ṣaḍviṁśo'dhyāyaḥ - ailotpattiḥ
+  saptaviṁśo'dhyāyaḥ - amāvasuvaṁśakīrtanam
+  aṣṭāviṁśo'dhyāyaḥ - āyuvaṁśakathanam
+  ekonatriṁśo'dhyāyaḥ - kāśyapavarṇanam
+  triṁśo'dhyāyaḥ - yayāticaritrakathanam
+  ekatriṁśo'dhyāyaḥ - kakṣeyuvaṁśavarṇanam
+  dvātriṁśo'dhyāyaḥ - puruvaṁśānukīrtanam
+  trayastriṁśo'dhyāyaḥ - yaduvaṁśavarṇanaṁ kārtavīryotpattiśca
+  catustriṁśo'dhyāyaḥ - vṛṣṇivaṁśavarṇanam
+  atha pañcatriṁśo'dhyāyaḥ - kṛṣṇavaṁśavarṇanam
+  ṣaṭtriṁśo'dhyāyaḥ - kroṣṭuvaṁśavarṇanam
+  saptatriṁśo'dhyāyaḥ - babhruvaṁśavarṇanam
+  chapter 38
+  atha ekonacatvāriṁśo'dhyāyaḥ - akrūracaritam
+  atha catvārimśo'dhyāyaḥ - varāhotpattivarṇanam
+  atha ekacatvāriṁśo'dhyāyaḥ - viṣṇvavatāravarṇanam
+  atha dvicatvāriṁśo'dhyāyaḥ - viṣṇorīśvaratvakathanam
+  atha tricatvāriṁśo'dhyāyaḥ - daityasenavarṇanam
+  atha pañcacatvārimśo'dhyāyaḥ - devāsurasaṅgrāmavarṇanam
+  atha ṣatcatvāriṁśo'dhyāyaḥ - daityaparājayaḥ
+  atha saptacatvāriṁśo'dhyāyaḥ - kālanemiparākramaḥ
+  atha aṣṭacatvāriṁśo'dhyāyaḥ - kālanemivadhaḥ
+  atha ekonapañcāśattamo'dhyāyaḥ - lokavarṇanam
+  atha pañcāśattamo'dhyāyaḥ - nārāyaṇāśramavarṇanam
+  atha ekapañcāśattamo'dhyāyaḥ - viṣṇudevasaṁvādaḥ
+  atha dvipañcāśattamo'dhyāyaḥ - viṣṇuṁ prati pṛthivyā vākyam
+  atha tripañcāśattamo'dhyāyaḥ - aṁśāvataraṇam
+  atha catuḥpañcāśattamo'dhyāyaḥ - viṣṇuṁ prati devarṣervākyam
+  atha pañcapañcāśattamo'dhyāyaḥ - brahmavākyam
+  Viṣṇu Parva
+  atha prathamo'dhyāyaḥ - nāradāgamanam
+  atha dvitīyo'dhyāyaḥ - kaṁsasaṁketaḥ āryānuśāsanaṁ ca
+  atha tritīyo'dhyāyaḥ - āryāstavaḥ
+  atha caturtho'dhyāyaḥ - viśnvavatāravarṇanam
+  atha pañcamo'dhyāyaḥ - nandavrajagamanam
+  atha ṣaṣṭho'dhyāyaḥ - śakaṭabhaṅgapūtanāvadhau
+  atha saptamo'dhyāyaḥ - yamalārjunabhaṅgaḥ
+  atha aṣṭamo'dhyāyaḥ - vṛkavarṇanam
+  atha navamo'dhyāyaḥ - vrindāvanapraveśaḥ
+  atha daśamo'dhyāyaḥ - prāvṛḍvarṇanam
+  atha ekādaśo'dhyāyaḥ - yamunāvarṇanam
+  atha dvādaśo'dhyāyaḥ - kāliyadamanam
+  atha tryodaśo'dhyāyaḥ - dhenukavadhaḥ
+  atha caturdaśo'dhyāyaḥ - pralambavadhaḥ
+  atha pañcadaso'dhyāyaḥ - kṛṣṇaṁ prati gopavākhyam
+  atha ṣoḍaśo'dhyāyaḥ - śaradvarṇanam
+  atha saptadaśo'dhyāyaḥ - govardhanamahotsavaḥ
+  athāṣṭādaśo'dhyāyaḥ - govardhanadhāraṇam
+  atha ekonaviṁśo'dhyāyaḥ - govindābhiṣekaḥ
+  atha viṁśo'dhyāyaḥ - hallīsakakrīḍanam
+  atha ekaviṁśo'dhyāyaḥ - vṛṣabhāsuravadhaḥ
+  atha dvāviṁśo'dhyāyaḥ - akrūraprasthānam
+  atha trayoviṁśo'dhyāyaḥ - andhakavacanam
+  atha caturviṁśo'dhyāyaḥ - keśivadhaḥ
+  atha pañcaviṁśo'dhyāyaḥ - akrūrāgamanam
+  atha ṣaḍviṁśo'dhyāyaḥ - akrūradarśanam
+  atha saptaviṁśo'dhyāyaḥ - kaṁsadhanurbhaṅgaḥ
+  atha aṣṭāviṁśo'dhyāyaḥ - kaṁsasya janmādivṛttam
+  atha ekonatriṁśo'dhyāyaḥ - kuvalayāpīḍamāraṇam
+  atha triṁśo'dhyāyaḥ - kaṁsavadhaḥ
+  atha ekatriṁśo'dhyāyaḥ - kaṁsayoṣitāṁ vilāpaḥ
+  atha dvātriṁśo'dhyāyaḥ - ugrasenābhiṣekaḥ
+  atha trayastriṁśo'dhyayaḥ - ramakṛṣṇayorvidyāsaṁpādanam
+  atha catustriṁśo'dhyāyaḥ - jarāsaṁdhena mathuroparodhaḥ
+  atha pañcatriṁśo'dhyāyaḥ - yādavamāgadhayuddham
+  atha ṣaṭtriṁśo'dhyāyaḥ - jarāsaṁdhapayānam
+  atha saptatriṁśo'dhyāyaḥ - haryaśvarājakathā yadorutpattiśca
+  athāṣṭātriṁśo'dhyāyaḥ - yādavotpattiḥ teṣāṁ parākramādi ca
+  atha ekonacatvāriṁśo'dhyāyaḥ - jāmadagnyena rāmakṛṣṇayoḥ saṅgatiḥ
+  atha catvāriṁśo'dhyāyaḥ - gomantārohaṇam
+  athaikacatvāriṁśo'dhyāyaḥ - jarāsaṁdhābhigamanam
+  atha dvicatvāriṁśo'dhyāyaḥ - gomantadāhaḥ
+  atha tricatvāriṁśo'dhyāyaḥ - jarāsaṁdhaparābhavaḥ
+  atha catuścatvāriṁśo'dhyāyaḥ - śṛgālākhyarājavadhaḥ
+  atha pañcacatvāriṁśo'dhyāyaḥ - rāmakṛṣṇayormathurāgamanam
+  atha ṣaṭcatvāriṁśo'dhyāyaḥ - rāmasya gokulgamanaṁ yamunākarṣaṇaṁ ca
+  atha saptacatvāriṁśo'dhyāyaḥ - rukmiṇīsvayaṁvarārthaṁ kṛṣṇasya kuṇḍinapuraṁ prati gamanam
+  athāṣṭacatvāriṁśo'dhyāyaḥ - vidarbhasabhāyāṁ jarāsaṁdhasunīthayorbhāṣaṇaṁ
+  atha ekonapañcāśattamo'dhyāyaḥ - dantavaktrasya bhāṣaṇaṁ bhīṣmakasya nirṇayaśca
+  atha pañcāśattamo'dhyāyaḥ - bhīṣmakasaṁsadi kṛṣṇenāśvāsanam
+  athaikapañcāśattamo'dhyāyaḥ - kṛṣṇabhīṣmakasaṁvādaḥ
+  atha dvipañcāśattamo'dhyāyaḥ - kālayavanaṁ prati śālavagamanam
+  atha tripañcāśattamo'dhyāyaḥ - kālayavanaṁ prati jarāsaṁdhasaṁdeśaḥ
+  atha catuṣpañcāśattamo'dhyāyaḥ - kālayavanavākyaṁ
+  atha pañcapñcāśattamo'dhyāyaḥ - dvāravatīprayāṇasaṅketaḥ
+  pañcpañcāśattame ca garuḍapreṣaṇāntaram
+  atha ṣaṭpañcāśattamo'dhyāyaḥ - kālayavanasyābhiyogo dvāravatīprayāṇaṁ ca
+  atha saptapañcāśattamo'dhyāyaḥ - kālayavanavadhaḥ
+  athāṣṭapañcāśattamo'dhyāyaḥ - dvāravatīnagaranirmāṇam
+  athaikonaṣaṣṭitamo'dhyāyaḥ - rukmiṇīharaṇam
+  atha ṣaṣṭitamo'dhyāyaḥ - rukmiparājayaḥ
+  athaikaṣaṣṭitamo'dhyāyaḥ - pradyumnavivāho rukmivadhaśca
+  atha dviṣaṣṭitamo'dhyāyaḥ - baladevamāhātmyam
+  atha triṣaṣṭitamo'dhyāyaḥ - narakavadhaḥ
+  atha catuḥṣaṣṭitamo'dhyāyaḥ - pārijātaharaṇam
+  atha pañcaṣaṣṭitamo'dhyāyaḥ - pārijātanibaṁdhanaḥ satyākopaḥ
+  atha ṣaṭṣaṣṭitamo'dhyāyaḥ - kṛṣṇena bhāmākrodhakāraṇapraśnaḥ
+  atha saptaṣaṣṭitamo'dhyāyaḥ - pārijātotpattikathanam
+  athāṣṭaṣaṣṭitamo'dhyāyaḥ - pārijātaharaṇe kṛṣṇapratijñā
+  athaikonasaptatimo'dhyāyaḥ - indrasya pārijātadāne'saṁmatiḥ
+  atha saptatitamo'dhyāyaḥ - pārijātaṁ na dāsyāmītīndrabhāṣaṇam
+  athaikasaptatitamo'dhyāyaḥ - śakraniścayakathanārthaṁ nāradasya dvārakām prati gamanam
+  atha dvisaptatitamo'dhyāyaḥ - kaśyapakṛtaṁ rudrastotram
+  atha trisaptatitamo'dhyāyaḥ - indrakṛṣṇayoryuddhaṁ viṣṇorutkarṣaśca
+  atha catuḥsaptatitamo'dhyāyaḥ - kṛṣṇakṛtā śivastutiḥ
+  atha pañcasaptatitamo'dhyāyaḥ - svargātpārijātānayanam
+  atha ṣaṭsaptatitamo'dhyāyaḥ - dyutaroḥ punaḥ svasthāne nayanam
+  ātha saptasaptatitamo'dhyāyaḥ - punyākavidhiḥ
+  athāṣṭasaptatitamo'dhyāyaḥ - puṇyakavratavarṇanam
+  athaikonāśītitamo'dhyāyaḥ - puṇyakavratavarṇanam
+  athāśītitamo'dhyāyaḥ - aṅganirveśahetūni vratāni
+  athaikāśītitamo'dhyāyaḥ - umāvratakathanasamāptiḥ
+  atha dvyaśītitamo'dhyāyaḥ - ṣaṭpuravadhaḥ
+  atha tryaśītitamo'dhyāyaḥ - yaśavistaro duṣṭanigrahaśca
+  atha caturaśītitamo'dhyāyaḥ - aniruddhavikramaḥ rājñāṁ bandhanaṁ ca
+  atha pañcāśītitamo'dhyāyaḥ - nikumbhaprabhṛtīnāṁ vadhaḥ
+  atha ṣaḍaśītitamo'dhyāyaḥ - andhakavadhaḥ
+  atha saptaśītitamo'dhyayaḥ - mahādevenāndhakavadhaḥ
+  athāṣṭāśītitamo'dhyāyaḥ - jalakrīḍāvarṇanam
+  atha ekonanavatitamo'dhyāyaḥ - chālikyakrīḍā
+  atha navatitamo'dhyāyaḥ - bhānumatīharaṇam nikumbhavadhaśca
+  athaikanavatitamo'dhyāyaḥ - vajranābhavadhavṛttāntaḥ
+  atha dvinavatitamo'dhyāyaḥ - vajranābhapuraṁ prati pradyumnādīnāṁ gamanam
+  atha trinavatitamo'dhyāyaḥ - vajranābhapure pradyumnapraveśaḥ
+  atha caturnavatitamo'dhyāyaḥ - prabhāvatīpāṇigrahaṇam
+  atha pañcanavatitamo'dhyāyaḥ - pradyumnabhāṣaṇam
+  atha ṣaṇṇavatitamo'dhyāyaḥ - pradyumnadaityayuddham
+  atha saptanavatitamo'dhyāyaḥ - vajranābhavadhaḥ
+  athāśṭanavatitamo'dhyāyaḥ - punarviśeṣato dvāravatīnirmāṇam
+  atha navanavatitamo'dhyāyaḥ - kṛṣṇasya dvārakāpraveśaḥ
+  atha śatatamo'dhyāyaḥ - kṛṣṇasya sabhāpraveśaḥ
+  athaikottaraśatatāmo'dhyāyaḥ - kṛṣṇaparākramavarṇanam
+  atha dvyadhikaśatatamo'dhyāyaḥ - nāradavākye kṛṣṇastutiḥ
+  atha tryadhikaśatatamo'dhyāyaḥ - vriṣṇivamśavarṇanam
+  atha caturadhikaśatatamo'dhyāyaḥ - pradyumnaharaṇam
+  atha pañcadhikaśatatamo'dhyāyaḥ - pradyumnena śambarasainyavidrāvaṇam
+  atha ṣaḍathikaśatatamo'dhyāyaḥ - śambaravadhe nāradavākyam
+  atha saptādhikaśatatamo'dhyāyaḥ - śambaravadhaḥ
+  athāṣṭādhikaśatatamo'dhyāyaḥ - māyāvatyā saha pradyumnasya dvārakāgamanam
+  atha navādhikaśatatamo'dhyāyaḥ - baladevāhnikam
+  atha daśādhikaśatatamo'dhyāyaḥ - dhanyopākhyānam
+  athaikādaśādhikaśatatamo'dhyāyaḥ - vāsudevamāhātmyam
+  atha dvādaśādhikaśatatamo'dhyāyaḥ - kṛṣṇasyodīcīgamanam
+  atha trayodaśādhikaśatatamo'dhyāyaḥ - mṛtabrāhmaṇaputrasya punaḥ pratyānayanam
+  atha caturdaśādhikaśatatamo'dhyāyaḥ - gūḍhodghāṭanam
+  atha pañcadaśādhikaśatatamo'dhyāyaḥ - vāsudevaparākramavarṇanam
+  atha ṣoḍaśadhikaśatatamo'dhyāyaḥ - bāṇāsurākhyānam
+  atha saptadaśādhikaśatatamo'dhyāyaḥ - pārvatyāḥ sakāśāt uṣāyā varalābhaḥ
+  athāṣṭādaśādhikaśatatamo'dhyāyaḥ - uṣāyāḥ svapnadarśanamaniruddhānayanārthaṁ citralekhāyā dvārakāgamanaṁ ca
+  athaikonaviṁśatyadhikaśatatamo'dhyāyaḥ - aniruddhasyoṣayā saha gāndharvena vivāho bāṇatatsainyābhyāṁ yuddhaṁ ca
+  atha viṁśatyadhikaśatatamo'dhyāyaḥ - aniruddhakṛtāryāstavo tadvaralābhaśca
+  atha ekaviṁśatyadhikaśatatamo'dhyāyaḥ - śrutahṛtāniruddhapāśabandhanasya kṛṣṇasya śoṇitapuragamanam
+  atha dvāviṁśatyadhikaśatatamo'dhyāyaḥ - yuddhe'gnigaṇāpayānaṁ jvarotpattistena kṛṣṇasya yuddhaṁ ca
+  atha trayoviṁśatyadhikaśatatamo'dhyāyaḥ - jvarasya parājayo varalābhaśca
+  atha caturviśatyadhikaśatatamo'dhyāyaḥ - bāṇasainyaḥ saha kṛṣṇasya yuddhaṁ bāāasainyāpayānaṁ rudreṇa saha kṛṣṇayuddhādikīrtanaṁ ca
+  atha pañcaviṁśatyadhikaśatatamo'dhyāyaḥ
+  atha ṣadviṁśatyadhikaśatatamo'dhyāyaḥ - kārtikeyāpayānaṁ bāṇabāhucchedanaṁ bāṇasya harādvaralābhādikīrtanaṁ ca
+  atha saptaviṁśatyadhikaśatatamo'dhyāyaḥ - aniruddhasya nāgapāśamocanam kṛṣṇasya varuṇālayagamanam varuṇena saha yuddhaṁ dvārakāpratyāgamanaṁ ca
+  atha āśṭāviṁśatyadhikaśatatamo'dhyāyaḥ - uṣayā sahāniruddhasya vivāhaḥ uśāharaṇasamāptiśca
+  Bhaviśya Parva
+  atha prathamo'dhyāyaḥ - pāṇḍavavaṁśapratiṣṭhākīrtanam
+  atha dvitīyo'dhyāyaḥ - vyāsaṁ prati rājasūyaviṣaye janamejayapraśnaḥ
+  atha tṛtīyo'dhyāyaḥ - vyāsoktaṁ kaliyugabhaviṣyam
+  atha caturtho'dhyāyaḥ - kaliyugavarṇanam
+  atha pañcamo'dhyāyaḥ - janamejayāśvamedhaḥ indrasya kāpaṭyaṁ ca
+  atha ṣaṣṭo'dhyāyaḥ - etadgranthaśravaṇaphalam
+  atha saptamo'dhyāyaḥ - puṣkaraprādurbhāvaḥ
+  atha aṣṭamo'dhyāyaḥ - kṛtādiyugaparimāṇam
+  atha navamo'dhyāyaḥ - ekārṇavavidhiḥ
+  atha daśamo'dhyāyaḥ - ekārṇave bhagavanmārkaṇḍeyasaṁvādaḥ
+  atha ekādaśo'dhyāyaḥ - mahāpadmotpattiḥ
+  atha dvādaśo'dhyāyaḥ - sarvabhūtotpattiḥ
+  atha trayodaśo'dhyāyaḥ - madhukaiṭabhavarapradānam
+  atha caturdaśo'dhyāyaḥ - brahmaṇo mānasaputrāṇāmutpattiḥ
+  atha pañcadaśo'dhyāyaḥ - janamejayapraśnaḥ
+  atha ṣoḍaśo'dhyāyaḥ - sāṅkhyayogavicāraḥ
+  atha saptadaśo'dhyāyaḥ - karmaphalaparicchedāya yogavarṇanam
+  athāṣṭādaśo'dhyāyaḥ - yogopasargakathanam
+  athaikonaviṁśo'dhyāyaḥ - saguṇabrahmavido yugadharmakīrtanam
+  atha viṁśo'dhyāyaḥ - manodhāraṇavicāraḥ
+  athaikaviṁśo'dhyāyaḥ - karmamārgakathanam
+  atha dvāviṁśo'dhyāyaḥ - pravṛttidharmaphalam
+  atha trayoviṁśmo'dhyāyaḥ - prāṇāyāmavarṇanam
+  atha caturviṁśo'dhyāyaḥ - varṇāśramadharmaparipālanam
+  atha pañcaviṁśo'dhyāyaḥ - īśabhaktimāhātmyam
+  atha ṣaḍviṁśatitamo'dhyāyaḥ - mohavivekayoryuddham
+  atha saptaviṁśo'dhyāyaḥ - ātmopāsanādikathanam
+  athāṣṭhāviṁśatitamo'dhyāyaḥ - viṣṇostapaścaryā paramaiśvaryalābhaśca
+  athaikonatriṁśattamo'dhyāyaḥ - devāsurāṇāṁ tapaḥsiddhiḥ
+  atha triṁśattamo'dhyāyaḥ - pṛthurājyābhiṣekakathanādi
+  athaikatriṁśo'dhyāyaḥ - hiraṇyakaśipo rājasūyavarṇanam
+  atha dvātriṁśo'dhyāyaḥ - dakṣayajñavināśaḥ
+  atha trayastriṁśo'dhyāyaḥ - varāhaprādurbhāvavarṇanam
+  atha catustriṁśo'dhyāyaḥ - varāhakṛto dharoddhāraḥ
+  atha pañcatriṁśo'dhyāyaḥ - mahīvarṇanam
+  atha ṣaṭtriṁśo'dhyāyaḥ - hiraṇyagarbhādyutpattikathanam
+  atha saptatriṁśo'dhyāyaḥ - lokānāmādhipatyavyavasthāpanam
+  athāṣṭātriṁśo'dhyāyaḥ - devāsurayuddhodyogaḥ tadyuddhavarṇanaṁ ca
+  athaikonacatvāriṁśo'dhyāyaḥ - hiraṇyākṣavadhaḥ
+  atha catvāriṁśo'dhyāyaḥ - indradīnāṁ mocanaṁ teṣāmādhipatyalābhaśca
+  athaikacatvāriṁśo'dhyāyaḥ - nṛsiṁhāvatāraḥ
+  atha dvicatvāriṁśo'dhyāyaḥ - hiraṇyakaśipusabhāvarṇanam
+  atha tricatvāriṁśo'dhyāyaḥ - nṛsiṁhaṁ dṛṣṭvā dānavānāṁ vismayaḥ prahrādavākyaṁ ca
+  atha catuścatvāriṁśo'dhyāyaḥ - nṛsiṁhasyopari daityānāṁ śastrāstrapātaḥ
+  atha pañcacatvāriṁśo'dhyāyaḥ - nṛsiṁhakṛto daityamāyānirāsaḥ
+  atha ṣaṭcatvāriṁśo'dhyāyaḥ - hiraṇyakaśipoḥ parākramaḥ
+  atha saptacatvāriṁśo'dhyāyaḥ - hiraṇyakaśiporvadho brahmakṛtā nṛsiṁhastutiśca
+  athāṣṭacatvāriṁśo'dhyāyaḥ - vāmanaprādurbhāve balerabhiṣekaḥ
+  athaikonapañcāśattamo'dhyāyaḥ - trailokyavijayārthaṁ balerudyogaḥ, mayasya yuddhābhigamanaṁ ca
+  atha pañcāśattamo'dhyāyaḥ - śambarādidaityasannahanam
+  athaikapañcāśattamo'dhyāyaḥ - surāsurayuddhe baleḥ svayamudyogavarṇanam
+  atha dvipañcāśattamo'dhyāyaḥ - devasainyānāṁ yuddhodyogaḥ
+  atha tripañcāśattamo'dhyāyaḥ - devāsurayuddhādyāraṁbhe sanakādyāgamanam
+  atha catuḥpañcāśattamo'dhyāyaḥ - devāsurayostumulayuddhasya yajñarūpeṇa varṇanam
+  atha pañcapañcāśattamo'dhyāyaḥ - harādidevaiḥ saha namuciprabhṛtīnāṁ ghoratarayuddham
+  atha ṣaṭpañcāśattamo'dhyāyaḥ - devāsurayuddhe kujambotkarṣavarṇanam
+  atha saptapañcāśattamo'dhyāyaḥ - devāsurayuddhe vṛtrāsurotkarṣavarṇanam
+  athāṣṭapañcāśattamo'dhyāyaḥ - devāsurayuddhe keśirudrayostumulayuddham
+  athaikonaṣaṣṭitamo'dhyāyaḥ - devāsurayuddhe kālaprahrādayoryuddham
+  atha ṣaṣṭitamo'dhyāyaḥ - devāsurayuddhe kuberānuhrādayoryuddham
+  athaikaṣaṣṭitamo'dhyāyaḥ - devāsurayuddhe vipracittivaruṇayoryuddham
+  atha dviṣaṣṭitamo'dhyāyaḥ - bṛhaspatikṛto'gnistavaḥ
+  atha triṣaṣṭitamo'dhyāyaḥ - baliṁ prati prahrādavākhyam
+  atha catuḥṣaṣṭitamo'dhyāyaḥ - balivāsavayoryuddhaṁ vāsavasya parājayaśca
+  atha pañcaṣaṣṭitamo'dhyāyaḥ - balervijaye śriyaḥ svayamāgamanakathanam
+  atha ṣaṭṣaṣṭitamo'dhyāyaḥ - devagaṇaiḥ saha kaśyapādityor-brahmasadanagamanakathanam
+  atha saptaṣaṣṭitamo'dhyāyaḥ - kaśyapādīnprati brahmavākyaṁ kṣirodasyottare tīre kaśyapādergamanaṁ tapaścaryā ca
+  athāṣṭaṣaṣṭitamo'dhyāyaḥ - kaśyapakṛtā parabrahmastutiḥ
+  athaikonasaptatitamo'dhyāyaḥ - kaśyapādinprati mahāviṣnorvarapradānakathāvatāraḥ
+  atha saptatitamo'dhyāyaḥ - vāmanaprādurbhāvaḥ
+  athaikasaptatitamo'dhyāyaḥ - vāmanasya baliyajñe gamanaṁ tripādabhūmilābhaḥ trivikramamūrtidhāraṇaṁ ca
+  atha dvisaptatitamo'dhyāyaḥ - viṣṇorādeśāt baleḥ pātālapraveśaḥ tatkṛtaviṣṇustavaḥ baliṁ prati garuḍasya uktipratyuktī vāmanastavaphalakathanaṁ ca
+  atha trisaptatitamo'dhyāyaḥ - kṛṣṇaṁ prati rukmiṇyāḥ putraprārthanākathanam
+  atha catuḥsaptatitamo'dhyāyaḥ - śrīkṛṣṇasya kailāsagamanavicāraḥ
+  atha pañcasaptatitamo'dhyāyaḥ - dvāravatīrakṣaṇe yādavān prati śrīkṛṣṇasya vacanam
+  atha ṣaṭsaptatitamo'dhyāyaḥ - śrīkṛṣṇasya badarikāśramagamanam
+  ātha saptasaptatitamo'dhyāyaḥ - śrīkṛṣṇasya badarikāśrame ātithyasvīkāraḥ
+  atha aṣṭasaptatitamo'dhyāyaḥ - śrīkṛṣṇasya samādhiḥ kolāhalaśca
+  athaikonāśītitamo'dhyāyaḥ - piśācāgamanam
+  athāśītitamo'dhyāyaḥ - ghaṇṭākarṇakṛtā viṣṇustavaprārthanā tasya samādhilābhaśca
+  atha ekāśītitamo'dhyāyaḥ - ghaṇṭākarṇasya viṣṇusākṣātkāralābhaḥ
+  atha dvyaśītitamo'dhyāyaḥ - ghaṇṭākarṇakṛto viṣṇustavaḥ
+  atha tryaśītitamo'dhyāyaḥ - ghaṇṭākarṇasya muktiḥ
+  atha caturaśītitamo'dhyāyaḥ - śrīkṛṣṇatapovarṇanam
+  atha pañcāśītitamo'dhyāyaḥ - śrīkṛṣṇasamīpe indrādidevaānāmāgamanam
+  atha ṣaḍaśītitamo'dhyāyaḥ - śrīkṛṣṇasamīpe śivāgamanam
+  atha saptāśītitamo'dhyāyaḥ - śrīviṣṇukṛtā śivastutiḥ
+  atha aṣṭāśītitamo'dhyāyaḥ - śrīśivakṛtā viṣṇustutiḥ
+  atha navāśītitamo'dhyāyaḥ - mahādevena kṛṣṇasvarūpavarṇanam
+  atha navatitamo'dhyāyaḥ - punarapi śivakṛtā viṣṇustutiḥ
+  athaikanavatitamo'dhyāyaḥ - pauṇḍrakavṛttāntarāmbhaḥ
+  ātha dvinavatitamo'dhyāyaḥ - pauṇḍrakanāradasaṁvādaḥ
+  atha trinavatitamo'dhyāyaḥ - pauṇḍrakasya dvārakāvarodhaḥ
+  atha caturṇavatitamo'dhyāyaḥ - yādavānāṁ yuddhodyogaḥ
+  atha pañcanavatitamo'dhyāyaḥ - sātyakipauṇḍrakayoḥ saṁvādaḥ
+  atha ṣaṇṇavatitamo'dhyāyaḥ - sātyakipauṇḍrakayoryuddham
+  atha saptanavatitamo'dhyāyaḥ - sātyakipauṇḍrakayoryuddham
+  athāṣṭtanavatitamo'dhyāyaḥ - elalavyasainyavadhaḥ
+  atha navanavatitamo'dhyāyaḥ - pauṇḍrakayuddham
+  atha śatatamo'dhyāyaḥ - dvārakāyāṁ pratyāgatasya śrīkṛṣṇasya pauṇḍrakeṇa saha yuddham
+  atha ekādhikaśatatamo'dhyāyaḥ - pauṇḍrakavadhaḥ
+  atha dvyadhikaśatatamo'dhyāyaḥ - ekalavyaniryāṇam
+  atha tryadhikaśatatamo'dhyāyaḥ - vaiśampāyanaṁ prati janamejayapraśnaḥ
+  atha caturadhikaśatatamo'dhyāyaḥ - haṁsaḍimbhakotpattiḥ
+  atha pañcādhikaśatatamo'dhyāyaḥ - haṁsaḍimbhakayorvaralābhaḥ
+  atha ṣaḍadhikaśatatamo'dhyāyaḥ - haṁsaḍimbhakayormṛgayā
+  atha saptādhikaśatatamo'dhyāyaḥ - durvāsodarśanam
+  athāṣṭādhikaśatatamo'dhyāyaḥ - saṁnyāsadharmanindā
+  atha navādhikaśatatamo'dhyāyaḥ - durvāsaso bhāṣaṇam
+  atha daśādhikaśatatamo'dhyāyaḥ - yatīnāṁ dvārakāgamanam
+  athaikādaśādhikaśatatamo'dhyāyaḥ - śrīkṛṣṇaṁ prati durvāsaso vākyam
+  atha dvādaśādhikaśatatamo'dhyāyaḥ - kṛṣṇasya haṁsaḍimbhakavadhapratijñā yatibhojanaṁ ca
+  atha trayodaśādhikaśatatamo'dhyāyaḥ - haṁsaḍimbhakayordūtapreṣaṇam
+  atha caturdaśādhikaśatatamo'dhyāyaḥ - janārdanākhyadūtasya dvāravatīprayāṇam
+  atha pañcadaśādhikaśatatamo'dhyāyaḥ - dūtasya saṁdeśanivedanam
+  atha ṣoḍaśādhikaśatatamo'dhyāyaḥ - śrīkṛṣṇasya pratisaṁdeśaḥ
+  atha saptadaśādhikaśatatamo'dhyāyaḥ - haṁsavākyam
+  atha aṣṭādaśādhikaśatatamo'dhyāyaḥ - sātyakivākyam
+  athaikonaviṁśādhikaśatatamo'dhyāyaḥ - sātyakipratiprayāṇam
+  athaikonaviṁśādhikaśatatamo'dhyāyaḥ - śrīkṛṣṇasya puṣkaraṁ prati gamanam
+  athaikoviṁśādhikaśatatamo'dhyāyaḥ - ubhayasainyayoḥ puṣkaratīrthapraveśaḥ
+  ātha dvaviṁśādhikaśatatamo'dhyāyaḥ - saṅkulayuddham
+  atha trayoviṁśādhikaśatatamo'dhyāyaḥ - vicakravadhaḥ
+  atha caturviṁśādhikaśatatamo'dhyāyaḥ - haṁsabalabhadrayoryuddham
+  atha pañcarviṁśādhikaśatatamo'dhyāyaḥ - sātyakiḍimbhakayoryuddham
+  atha ṣaḍviṁśatyadhikaśatatamo'dhyāyaḥ - hiḍimbena sākaṁ vasudevograsenayoryuddham balabhadreṇa hiḍimbaparābhavaśca
+  atha saptaviṁśādhikaśatatamo'dhyāyaḥ - śrīkṛṣṇahaṁsayoryuddham
+  athāṣṭāviṁśādhikaśatatamo'dhyāyaḥ - haṁsavadhaḥ
+  athaikonaviṁśādhikaśatatamo'dhyāyaḥ - ḍimbhakasyātmatyāgaḥ
+  atha triṁṣadadhikaśatatamo'dhyāyaḥ - nandayaśodayorgovardhane śrīkṛṣṇadarśanam
+  athaikatriṁṣadadhikaśatatamo'dhyāyaḥ - śrīkṛṣṇasya dvāravatīgamanam
+  atha dvātriṁṣadadhikaśatatamo'dhyāyaḥ - pārāyaṇaparvakrameṇa mahābhārataśravaṇaphalam
+  atha trayastriṁṣadadhikaśatatamo'dhyāyaḥ - tripuravadhavṛttāntaḥ
+  atha catustriṁṣadadhikaśatatamo'dhyāyaḥ - harivaṁśavṛttāntasaṁgrahaḥ
+  atha pañcastriṁṣadadhikaśatatamo'dhyāyaḥ - harivaṁśaśravaṇaphalaṁ mabhārātasamāptiśca
