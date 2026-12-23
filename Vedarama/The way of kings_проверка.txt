@@ -1,0 +1,24 @@
+Книга: The way of kings
+Адрес: https://vedarama.com/en/books/the-way-of-kings-duryodhana-guru-dasa
+Страниц сайта: 12; заголовков: 13; текстов: 0; картинок: 0
+Глав по MCP: 12
+Букв в исходнике: 42717; в .md: 42717
+Первый заголовок: The way of kings
+Последний заголовок: 10. Conclusion
+
+ЗАМЕЧАНИЙ НЕТ.
+
+Оглавление выгрузки:
+The way of kings
+  Publication details
+  Foreword
+  1. The king
+  2. Advisors
+  3. Kingdom
+  4. Protocol
+  5. Wealth
+  6. Policy
+  7. Action
+  8. Justice
+  9. Victory
+  10. Conclusion
