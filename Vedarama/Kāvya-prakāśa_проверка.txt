@@ -1,0 +1,220 @@
+Книга: Kāvya-prakāśa
+Адрес: https://vedarama.com/st/books/kavyapr
+Страниц сайта: 208; заголовков: 209; текстов: 0; картинок: 0
+Глав по MCP: 12
+Букв в исходнике: 198502; в .md: 198502
+Первый заголовок: Kāvya-prakāśa
+Последний заголовок: 86. alaṅkāra-doṣopasaṁhāraḥ
+
+ЗАМЕЧАНИЙ НЕТ.
+
+Оглавление выгрузки:
+Kāvya-prakāśa
+  Kāvya-prakāśa
+  kāvya-prakāśaḥ
+  || atha prathama ullāsaḥ
+  1. maṅgalācaraṇam
+  2. kāvya-prayojanāni
+  3. kāvyodbhava-hetuḥ
+  4. kāvya-svarūpam
+  5. upama-kāvyam
+  6. madhyama-kāvyam
+  7. avara-kāvyam
+  || atha dvitīya ullāsaḥ
+  1. śabda-bhedāḥ
+  2. artha-bhedāḥ
+  3. arthasyāpi vyañjakatā
+  4. vācaka-śabda-svarūpam
+  5. saṅketita-bhedāḥ
+  6. saṅketitasyaiva mukhyatvam, śakti-vṛtti-svarūpaṁ ca
+  7. prayojanavatyā lakṣaṇāyā bhedāḥ
+  8. sāropalākṣaṇā
+  9. sādhyavasānikā lakṣaṇāṁ
+  10. sopāsādhyavasānika-yogair ṇa-śuddhatvam
+  11. viṣayānukramaṇikā mūla-kāriśaś ca | sakala-bheda-saṅkalanam
+  12. lakṣaṇāyāṁ vyaṅgya-saṁbandhāsaṁbandhau
+  13. lakṣaṇāyāṁ vyaṅgya-prakārau
+  14. savyaṅgya-lākṣaṇā-bhedāḥ
+  15. lakṣaṇāśraya-śabdaḥ
+  16. vyañjanāyāṁ vyaṅgya-vyāpāratvam
+  17. lakṣaṇā-mūlā vyañjanā
+  18. śaktervyāpāratva-khaṇḍanam
+  19. lakṣaṇāyā vyāpāratva-khaṇḍanam
+  20. lākṣaṇāyā avyāratve hetuḥ
+  21. prayojanasya lakṣyatve'navasthā
+  22. prayojana-sāhitasya lakṣyatva-nirākaraṇam
+  23. sa-prayojanasyā-lakṣyatve hetuḥ
+  24. viśiṣṭe lakṣaṇāvyudāsaḥ
+  25. viśeṣāṇāṁ vyāpārāntara-gamyatvam
+  26. abhidhāmūlā vyañjanā
+  27. vyañjanāśraya-śabdaḥ
+  28. vyañjako'rthaḥ
+  || atha tṛtīya ullāsaḥ
+  1. artha-vyañjakatā
+  2. arthī vyañjanā
+  3. śabda-sahakṛtasyaivārthasya vyañjakatā
+  || atha caturtha ullāsaḥ
+  1. lakṣaṇā-mūla-dhvani-bhedāḥ
+  2. abhidhāmūla-dhvani-vibhāgaḥ
+  3. vivakṣitāny aparadhvani-bhedāḥ
+  4. rasādīnām alaṅkāryālaṅkāratva-bhedena dvaividhyam
+  5. rasa-svarūpam
+  6. rasa-viśeṣāḥ
+  7. sthāyi-bhāvāḥ
+  8. vyabhicāriṇaḥ
+  9. śāntasyāpi rasatvam
+  10. bhāva-svarūpam
+  11. rasābhāsa-bhāvābhāsa-svarūpam
+  12. bhāva-śantyādi
+  13. bhāva-śāntyādīnām aṅgitvam api
+  14. lakṣya-vyaṅgya-krama-vibhāgaḥ
+  15. śabda-śakty udbhava-svarūpam
+  16. artha-śakty udbhava-svarūpa-bhedāḥ
+  17. śabdārthobhayodbhava-svarūpam
+  18. dhvani-bheda-saṅkalanam
+  19. aṣṭādaśādhikyanirāse hetuḥ
+  20. śabdārthobhayodbhavāśrayaḥ
+  21. śabdodbhavārthodbhavāśrayaḥ
+  22. śakti-mūlāśrayaḥ
+  23. prakṛti-pratyayādi-padaika-deśa-racana-rasādyāśrayaḥ
+  24. sat phala-saṅkalanam
+  || atha pañcama ullāsaḥ
+  1. guṇī-bhūta-vyaṅgya-bhedāḥ
+  2. dhvani-guṇī-bhūta-vyaṅgya-miśraṇam
+  || atha ṣaṣṭha ullāsaḥ
+  1. śabdārtha-citrayoḥ kāvya-śabdārthayor guṇa-pradhāna-bhāvaḥ
+  || atha saptama ullāsaḥ
+  1. doṣa-sāmānya-lakṣaṇāśrayāḥ
+  2. pada-doṣāḥ
+  3. eṣu keṣāñcid vākya-gatatvam, padāṁśa-prakṛti-pratyayādi-gatatvaṁ ca
+  4. vākya-mātra-gata-doṣa-nāmāni
+  5. artha-doṣāḥ
+  6. punar ukta-doṣāpavādaḥ
+  7. śiṣṭa-prayukteṣv evāyam apavādaḥ, na sarvatra
+  8. nirhetutvādi-doṣāpavādaḥ
+  9. rasa-doṣāḥ
+  10. rasa-doṣāpavādaḥ
+  11. viruddha-bādhanasya guṇāvahatvam api
+  12. tatra-viruddhānāṁ bhinnāśrayataiva kāryā
+  13. nairantar ye viruddhānāṁ rasāntaritatvaṁ kāryam
+  14. smaryamāṇa-viruddhasya sāmyena vivakṣayāṁ doṣābhāvaḥ
+  15. viruddhayor apy aṅgāṅgī-bhāve doṣābhāvaḥ
+  || atha aṣṭama ullāsaḥ
+  1. guṇa-svarūpam
+  2. alaṅkāra-svarūpam
+  3. guṇanāmāni
+  4. mādhuryasya lakṣaṇaṁ kāryaṁ ca
+  5. kāryādikyam
+  6. ojaso lakṣaṇaṁ kāryaṁ ca
+  7. karyādhikyam
+  8. prasāda-laksāṇam
+  9. rasa-dharmāṇām apy eṣāṁ śabdārtha-vṛttitvam aupacārikam
+  10. daśa-saṅkhyā-nirāse hetuḥ
+  11. mādhuryādi-vyañjaka-varṇādayaḥ
+  12. madhurya-vyañjaka-racanākramaḥ
+  13. ojo-vyañjaka-racanākramaḥ
+  14. prasāda-vyañjaka-racanākramaḥ
+  15. kvacid racarā-viparyayo'pi
+  || atha navama ullāsaḥ
+  śabdālaṅkāreṣu vakroktiḥ
+  2. anuprāsaḥ
+  3. anuprāsa-bhedau
+  4. chekānuprāsa-svarūpam
+  5. vṛtty anuprāsa-svarūpam
+  6. vṛttis tridhā
+  7. keṣāñcin matena rītayaḥ
+  8. lāṭānuprāsaḥ
+  9. laṭānuprāsāśraya-bhedāḥ
+  10. yamakālaṅkārasya svarūpam, bheda-saṅkhyā ca
+  11. śleṣālaṅkārasya svarūpam, bheda-saṅkhyā ca
+  12. navamo'pi śleṣa-bhedaḥ
+  13. citrālaṅkāraḥ
+  14. punar uktavad ābhāsālaṅkāraḥ
+  || atha daśama ullāsaḥ
+  1. upamālaṅkāra-svarūpam
+  2. upamā-bhedau
+  3. pūrṇopamā-bhedāśrayāḥ
+  4. luptopamāsu dharma-lope
+  (Govindaṭhakkura’s Kāvya-pradīpa)
+  5. upamāna-lope
+  6. vācaka-lope upamā
+  7. dharma-vācakobhaya-lope upamā
+  8. dharmopamānayor lope upamā
+  9. upameya-vācakayor lope upamā
+  10. dharmopamāna-vācakānāṁ lope upamā
+  11. upamā-bheda-saṅkalanam
+  12. ananvayālaṅkāraḥ
+  13. upameyopamālaṅkāraḥ
+  14. utprekṣālaṅkāraḥ
+  15. sandehālaṅkāraḥ
+  16. rūpakālaṅkāraḥ
+  17. āropyamāṇānāṁ śrautatve rūpakam
+  18. āropyamāṇānāṁ śrotatve arthatve ca rūpakam
+  19. sāṅga-rūpakam
+  20. niraṅga-rūpakam
+  21. mālā-rūpakam
+  22. paramparita-rūpakam
+  23. apahnuty alaṅkāraḥ
+  24. śleṣālaṅkāraḥ
+  25. samāsokty alaṅkāraḥ
+  26. nidarśanālaṅkāraḥ
+  27. dvitīyānidarśanālaṅkāraḥ
+  28. aprastutaśaṁsālaṅkāra
+  29. aprastuta-praśaṁsā-bhedāḥ
+  30. śayokty alaṅkārasya svarūpaṁ bhedāś ca
+  31. prativastūpamālaṅkāraḥ
+  32. dṛṣṭāntālaṅkāraḥ
+  33. dīpakālaṅkāraḥ
+  34. mālā-dīpakālaṅkāraḥ
+  35. tulyayogitālaṅkāraḥ
+  36. vyatirekālaṅkāraḥ
+  37. vatireka-bhedāḥ
+  38. ākṣepālaṅkāraḥ
+  39. vibhāvanālaṅkāraḥ
+  40. viśeṣoktir alaṅkāraḥ
+  41. yathā-saṅkhyālaṅkāraḥ
+  42. arthāntara-nyāsālaṅkāraḥ
+  43. virodhālaṅkāraḥ
+  44. virodha-bhedāḥ
+  45. svabhāvokty-alaṅkāraḥ
+  46. vyaja-stuty-alaṅkāraḥ
+  47. sahotty alaṅkāraḥ
+  48. vinokty alaṅkāraḥ
+  49. parivṛtty alaṅkāraḥ
+  50. bhārkvālaṅkāraḥ
+  51. kāvya-liṅgālaṅkāraḥ
+  52. paryāyoktālaṅkāraḥ
+  53. udāttālaṅkāraḥ
+  54. samuccayālaṅkāraḥ
+  55. paryāyālaṅkāraḥ
+  56. anumānālaṅkāraḥ
+  57. parikarālaṅkāraḥ
+  58. vyājokty alaṅkāraḥ
+  59. parisaṅkhyālaṅkāraḥ
+  60. kāraṇamālālaṅkāraḥ
+  61. anyonyālaṅkāraḥ
+  62. uttarālaṅkāraḥ
+  63. sūkṣmālaṅkāraḥ
+  64. sārālaṅkāraḥ
+  65. asaṅgaty alaṅkāraḥ
+  66. samādhy alaṅkāraḥ
+  67. samālaṅkāraḥ
+  68. viṣamālaṅkāraḥ
+  69. aśribhālaṅkāraḥ
+  70. pratyanīkālaṅkāraḥ
+  71. mīlitālaṅkāraḥ
+  72. ekāvaly alaṅkāraḥ
+  73. smaraṇālaṅkāraḥ
+  74. bhrāntimad alaṅkāraḥ
+  75. pratīpālaṅkāraḥ
+  76. sāmānyālaṅkāraḥ
+  77. viśeṣālaṅkāraḥ
+  78. tad guṇālaṅkāraḥ
+  79. atad guṇālaṅkāraḥ
+  80. vyāghātālaṅkāraḥ
+  81. saṁsṛṣṭy alaṅkāraḥ
+  82. saṅkarālaṅkāraḥ
+  83. aniścaya-saṅkarālaṅkāraḥ
+  84. vyavasthita-saṁkarālaṅkāraḥ
+  85. saṅkara-saṅkhyopasaṁhāraḥ
+  86. alaṅkāra-doṣopasaṁhāraḥ

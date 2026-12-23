@@ -1,0 +1,228 @@
+Книга: Govinda-bhāṣya
+Адрес: https://vedarama.com/st/books/vs
+Страниц сайта: 216; заголовков: 217; текстов: 0; картинок: 0
+Глав по MCP: 18
+Букв в исходнике: 420786; в .md: 420786
+Первый заголовок: Govinda-bhāṣya
+Последний заголовок: 11. anāvṛtty-adhikaraṇam
+
+ЗАМЕЧАНИЙ НЕТ.
+
+Оглавление выгрузки:
+Govinda-bhāṣya
+  Govinda-bhāṣya
+  śrī-śrī-govinda-bhāṣyam
+  prathamo’dhyāyaḥ, prathamaḥ pādaḥ
+  brahma-jijñāsādhikaraṇam
+  4. samanvayādhikaraṇam
+  6. ānandamayādhikaraṇam
+  7. antar-adhikaraṇam
+  8. ākāśādhikaraṇam
+  9. prāṇādhikaraṇam
+  10. jyotiścaraṇādhikaraṇam
+  11. pādānta-prāṇādhikaraṇam
+  dvitīyaḥ pādaḥ
+  1. sarvatra-prasiddhādhikaraṇam
+  2. attādhikaraṇam
+  3. guhādhikaraṇam
+  4. antarādhikaraṇam
+  5. antaryāmy-adhikaraṇam
+  6. adṛśyādhikaraṇam
+  7. vaiśvānarādhikaraṇam
+  tṛtīyaḥ pādaḥ
+  1. dyu-bhv-ādy-adhikaraṇam
+  2. bhūmādhikaraṇam
+  3. akṣarādhikaraṇam
+  4. īkṣati-karmādhikaraṇam
+  5. daharādhikaraṇam
+  6. pramitādhikaraṇam
+  7. devatādhikaraṇam
+  8. bhāvādhikaraṇam
+  9. apaśūdrādhikaraṇam
+  10. kampanādhikaraṇam
+  11. arthāntarādhikaraṇam
+  caturthaḥ pādaḥ
+  1. ānumānikādhikaraṇam
+  2. camasādhikaraṇam
+  3. saṅkhyopasaṅgrahādhikaraṇam
+  4. kāraṇatvādhikaraṇam
+  4. jagad-vācitvādhikaraṇam
+  5. vākyānvayādhikaraṇam
+  6. prakṛty-adhikaraṇam
+  dvitīyo’dhyāyaḥ, prathamaḥ pādaḥ
+  1. smṛty-adhikaraṇam
+  2. yoga-pratyuktyādhikaraṇam
+  3. vilakṣaṇatvādhikaraṇam
+  4. asadity-adhikaraṇam
+  5. śiṣṭāparigrahādhikaraṇam
+  6. bhoktr-āpatty-adhikaraṇam
+  7. ārambhaṇādhikaraṇam
+  8. itara-vyapadeśādhikaraṇam
+  9. adhikādhikaraṇam
+  10. śabda-mūlādhikaraṇam
+  11. sarvopetādhikaraṇam
+  12. vikaraṇatvādhikaraṇam
+  13. līlā-kaivalyādhikaraṇam
+  14. vaiṣamya-nairghṛṇyādhikaraṇam
+  15. na karmāvibhāgādhikaraṇam
+  16. bhakta-pakṣa-pātādhikaraṇam
+  17. sarva-dharmopapatty-adhikaraṇam
+  || 2.1.37
+  dvitīyo’dhyāyaḥ, dvitīyaḥ pādaḥ
+  1. racanānupapatty-adhikaraṇam
+  2. mahad-dīrghādhikaraṇam
+  3. samudāyādhikaraṇam
+  4. abhāvādhikaraṇam
+  5. sarvathānupapatty-adhikaraṇam
+  6. ekasminn asambhavādhikaraṇam
+  7. paty-adhikaraṇam
+  8. utpatty-asambhavādhikaraṇam
+  dvitīyo’dhyāyaḥ, tṛtīyaḥ pādaḥ
+  1. viyad-adhikaraṇam
+  2. viyad-utpatty-adhikaraṇam
+  3. pratijñā-hāny-adhikaraṇam
+  4. mātariśvādhikaraṇam
+  5. asambhavādhikaraṇam
+  6. tejo’dhikaraṇam
+  7. ab-adhikaraṇam
+  8. pṛthivy-adhikaraṇam
+  9. tad-abhidhyānādhikaraṇam
+  10. carācara-vyapāśrayādhikaraṇam
+  11. ātmādhikaraṇam
+  12. jñādhikaraṇam
+  13. utkrānti-gaty-adhikaraṇam
+  14. pṛthag-upadeśādhikaraṇam
+  15. nityopalabdhi-prasaṅgādhikaraṇam
+  16. kartr-adhikaraṇam
+  17. aṁśādhikaraṇam
+  18. matsyādy-adhikaraṇam
+  19. adṛṣṭāniyamādhikaraṇam
+  dvitīyo’dhyāyaḥ, caturthaḥ pādaḥ
+  2. hastādayādhikaraṇam
+  3. prāṇāṇutvādhikaraṇam
+  4. prāṇa-śreṣṭhādhikaraṇam
+  5. vāyu-kriyādhikaraṇam
+  6. jīvopakaraṇatvādhikaraṇam
+  7. pañca-vṛtty-adhikaraṇam
+  8. śreṣṭhāṇutvādhikaraṇam
+  9. jyotir-ādy-adhikaraṇam
+  10. indriyādhikaraṇam
+  11. saṁjñā-mūrti-kḷpty-adhikaraṇam
+  tṛtīyo’dhyāyaḥ, prathamaḥ pādaḥ
+  1. tad-anantara-pratipatty-adhikaraṇam
+  2. kṛtātyayādhikaraṇam
+  3. saṁyamanādhikaraṇam
+  4. tat-svābhāvyāpatty-adhikaraṇam
+  5. nāticireṇādhikaraṇam
+  6. anyādhiṣṭhitādhikaraṇam
+  tṛtīyo’dhyāyaḥ, dvitīyaḥ pādaḥ
+  1. sandhy-adhikaraṇam
+  2. svapnādhikaraṇam
+  3. deha-yogādhikaraṇam
+  4. tad-abhāvādhikaraṇam
+  5. karmānusmṛti-śabda-vidhy-adhikaraṇam
+  6. mugdhādhikaraṇam
+  7. ubhaya-liṅgādhikaraṇam
+  8. arūpavad-adhikaraṇam
+  9. upamādhikaraṇam
+  10. avyaktādhikaraṇam
+  11. saṁrādhanādhikaraṇam
+  12. ahikuṇḍalādhikaraṇam
+  13. parādhikaraṇam
+  14. sthāna-viśeṣādhikaraṇam
+  15. anya-pratiṣedhādhikaraṇam
+  16. sarva-gatatvādhikaraṇam
+  17. phalādhikaraṇam
+  tṛtīyo’dhyāyaḥ tṛtīyaḥ pādaḥ
+  1. sarva-vedānta-pratyayādhikaraṇam
+  2. upasaṁhārādhikaraṇam
+  3. anyathātvādhikaraṇam
+  3. prakaraṇa-bhedādhikaraṇam
+  4. saṁjñāto’dhikaraṇam
+  5. sarvābhedādhikaraṇam
+  6. ānandādy-adhikaraṇam
+  7. priya-śirastvādy-aprāpty-adhikaraṇam
+  8. apūrvādhikaraṇam
+  9. samānādhikaraṇam
+  10. vedhādy-dhikaraṇam
+  11. hāny-adhikaraṇam
+  12. ubhayāvirodhādhikaraṇam
+  13. upapannādhikaraṇam
+  14. aniyamādhikaraṇam
+  15. akṣarādhikaraṇam
+  16. antarādhikaraṇam
+  vyatihārādhikaraṇam
+  17. satyādhikaraṇam
+  18. kāmādy-adhikaraṇam
+  19. tan-nirdhāraṇāniyamādhikaraṇam
+  20. pradānādhikaraṇam
+  22. pūrva-vikalpādhikaraṇam
+  23. vidyādhikaraṇam
+  24. anubandhādhikaraṇam
+  25. prajñāntarādhikaraṇam
+  26. tādvidhyādhikaraṇam
+  27. śarīre bhāvādhikaraṇam
+  28. tad-bhāva-bhāvitvādhikaraṇam
+  29. bhūma-jyāyastvādhikaraṇam
+  30. śabdādi-bhedādhikaraṇam
+  31. kāmyādhikaraṇam
+  32. yathāśraya-bhāvādhikaraṇam
+  tṛtīyo’dhyāyaḥ, caturthaḥ pādaḥ
+  1. puruṣārthādhikaraṇam
+  2. kāma-kārādhikaraṇam
+  3. pāriplavādhikaraṇam
+  pāriplavārtho iti cen, na, viśeṣitatvāt
+  4. kāma-kārādhikaraṇam
+  5. sarvāpekṣādhikaraṇam
+  6. sarvānnānumaty-adhikaraṇam
+  7. vihitatvādhikaraṇam
+  8. sarvathādhikaraṇam
+  9. vidhurādhikaraṇam
+  10. itarādhikaraṇam
+  11. svāmy-adhikaraṇam
+  12. sahakāryantara-vidhy-adhikaraṇam
+  13. kṛtsna-bhāvādhikaraṇam
+  14. anāviṣkārādhikaraṇam
+  15. aihikādhikaraṇam
+  16. mukti-phalādhikaraṇam
+  caturtho’dhyāyaḥ, prathamaḥ pādaḥ
+  1. āvṛtty-adhikaraṇam
+  2. ātmatvopāsanādhikaraṇam
+  3. pratīkādhikaraṇam
+  4. brahma-dṛṣṭy-adhikaraṇam
+  5. ādityādimaty-dhikaraṇam
+  6. āsīnādhikaraṇam
+  7. āpramāṇādhikaraṇam
+  8. tad-adhigamādhikaraṇam
+  9. itarādhikaraṇam
+  10. anārabdha-kāryādhikaraṇam
+  11. agnihotrādy-adhikaraṇam
+  12. itara-kṣapaṇādhikaraṇam
+  caturthādhyāye dvitīyaḥ pādaḥ
+  1. vāg-adhikaraṇam
+  2. mano’dhikaraṇam
+  3. adhyakṣādhikaraṇam
+  4. bhūtādhikaraṇam
+  5. āsṛty-upakramādhikaraṇam
+  6. para-sampatty-adhikaraṇam
+  7. avibhāgādhikaraṇam
+  8. tad-oko’dhikaraṇam
+  10. niśādhikaraṇam
+  11. dakṣiṇāyanādhikaraṇam
+  caturthādhyāye tṛtīyaḥ pādaḥ
+  1. arcir-ādy-adhikaraṇam
+  2. vāyv-adhikaraṇam
+  3. taḍid-adhikaraṇam
+  4. ātivāhikādhikaraṇam
+  5. vaidyutādhikaraṇam
+  6. kāryādhikaraṇam
+  8. apratīkālambanādhikaraṇam
+  9. viśeṣādhikaraṇam
+  caturthādhyāye, caturthaḥ pādaḥ
+  1. sampady āvirbhāvādhikaraṇam
+  2. muktādhikaraṇam
+  3. ātmādhikaraṇam
+  4. avibhāgādhikaraṇam
+  6. saṅkalpādhikaraṇam
+  7. ananyādhipaty-adhikaraṇam
+  11. anāvṛtty-adhikaraṇam
