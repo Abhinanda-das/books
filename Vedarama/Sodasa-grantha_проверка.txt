@@ -1,0 +1,29 @@
+Книга: Sodasa-grantha
+Адрес: https://vedarama.com/st/books/sodasa-san
+Страниц сайта: 17; заголовков: 18; текстов: 0; картинок: 0
+Глав по MCP: 17
+Букв в исходнике: 19819; в .md: 19819
+Первый заголовок: Sodasa-grantha
+Последний заголовок: 16. Sevā-phalam
+
+ЗАМЕЧАНИЙ НЕТ.
+
+Оглавление выгрузки:
+Sodasa-grantha
+  Sodasa-grantha
+  1. Yamunāṣṭakam
+  2 Bāla-bodhaḥ
+  3. Siddhānta-muktāvalī
+  4. Puṣṭi-pravāha-maryādā-bhedaḥ
+  5. Siddhānta-rahasyam
+  6. Nava-ratnam
+  7. Antaḥ-karaṇa-prabodhaḥ
+  8. Viveka-dhairyāśrayaḥ
+  9. Śrī-kṛṣṇāśrāyaḥ
+  10. Catuḥ-ślokī
+  11. Bhakti-vardhinī
+  12. Jala-bhedaḥ
+  13. Pañca-padyāni
+  14. Sannyāsa-nirṇayaḥ
+  15. Nirodha-lakṣaṇam
+  16. Sevā-phalam

@@ -1,0 +1,39 @@
+Книга: Mādhavendra Purī
+Адрес: https://vedarama.com/en/books/madhavendrapuri
+Страниц сайта: 23; заголовков: 24; текстов: 5; картинок: 0
+Глав по MCP: 8
+Букв в исходнике: 36402; в .md: 36402
+Первый заголовок: Mādhavendra Purī
+Последний заголовок: Summary
+
+ЗАМЕЧАНИЯ:
+  - Пропуск/сбой нумерации: после «79» идёт «Verse 96».
+  - Пропуск/сбой нумерации: после «96» идёт «Verse 104».
+  - Пропуск/сбой нумерации: после «104» идёт «Verse 286».
+  - Пропуск/сбой нумерации: после «286» идёт «Verse 330».
+
+Оглавление выгрузки:
+Mādhavendra Purī
+  Mādhavendra Purī: A link between Bengal Vaiṣṇavism and South Indian bhakti
+  Introduction
+  Caitanya and Bengal Vaiṣṇavism
+  The alleged affiliation with Madhva
+  Caitanya’s gurus
+  1. Keśava Bhāratī
+  2. Rāmānanda Rāya
+  3. Advaitācārya
+  4. Īśvara Purī
+  Mādhavendra Purī
+  1. His school affiliation and disciples
+  2. Aspects of Mādhavendra’s bhakti
+    Verse 79
+    Verse 96
+    Verse 104
+    Verse 286
+    Verse 330
+  Literary and historical observations
+  1. Vision
+  2. Separation
+  3. Finally
+  4. Conclusions
+  Summary
