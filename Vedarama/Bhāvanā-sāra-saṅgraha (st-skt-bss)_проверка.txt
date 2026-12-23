@@ -1,0 +1,41 @@
+Книга: Bhāvanā-sāra-saṅgraha
+Адрес: https://vedarama.com/st/books/skt-bss
+Страниц сайта: 29; заголовков: 30; текстов: 0; картинок: 0
+Глав по MCP: 3
+Букв в исходнике: 421109; в .md: 421109
+Первый заголовок: Bhāvanā-sāra-saṅgraha
+Последний заголовок: upasaṁhāraḥ
+
+ЗАМЕЧАНИЙ НЕТ.
+
+Оглавление выгрузки:
+Bhāvanā-sāra-saṅgraha
+  Bhāgaḥ 1
+  śrī-śrī-bhāvanā-sāra-saṅgrahaḥ
+  niśānta-līlā
+  śrī-gauracandraḥ
+  mūla-sūtraḥ
+  śrī-śrī-bhāvanā-sāra-saṅgrahaḥ
+  pūrvāhna-līlā
+  mūla-sūtra
+  śrī-śrī-bhāvanā-sāra-saṅgrahaḥ
+  atha pūrvāhna-līlā
+  Bhāgaḥ 2
+  śrī-śrī-bhāva-sāra-saṅgrahaḥ (II)
+  (4)
+  atha madhyāhna-līlā
+  Bhāgaḥ 3
+  śrī-śrī-bhāvanā-sāra-saṅgrahaḥ
+  (5)
+  pañcama-saṅgrahaḥ
+  atha aparāhna-līlā
+  (6)
+  ṣaṣṭha-saṅgrahaḥ
+  atha sāyāhna-līlā
+  (7)
+  saptama-saṅgrahaḥ
+  atha pradoṣa-līlā
+  (8)
+  aṣṭama-saṅgrahaḥ
+  atha nakta-līlā
+  upasaṁhāraḥ

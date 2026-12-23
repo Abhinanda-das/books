@@ -1,0 +1,138 @@
+Книга: Padyāvalī
+Адрес: https://vedarama.com/st/books/padyavali-rg
+Страниц сайта: 126; заголовков: 127; текстов: 0; картинок: 0
+Глав по MCP: 0
+Букв в исходнике: 67195; в .md: 67195
+Первый заголовок: Padyāvalī
+Последний заголовок: Extra verses:
+
+ЗАМЕЧАНИЙ НЕТ.
+
+Оглавление выгрузки:
+Padyāvalī
+  Padyāvalī
+  grantha-prārambhe maṅgalācaraṇam
+  atha śrī-kṛṣṇasya mahimā
+  atha bhajana-māhātmyam
+  atha nāma-māhātmyam
+  atha nāmakīrtanam
+  śrī-kṛṣṇakathāmāhātmyam
+  atha śrī-kṛṣṇa-dhyānam
+  atha bhakta-vātsalyam
+  śrī-draupadī-trāṇe tad-vākyam
+  atha tad-bhaktānāṁ māhātmyam
+  atha bhaktānāṁ dainyoktiḥ
+  atha bhaktānāṁ niṣṭhā
+  atha bhaktānāṁ sotkaṇṭhā-prārthanā
+  atha bhaktānām utkaṇṭhā
+  atha mokṣānādaraḥ
+  atha śrī-bhagavad-dharma-tattvam
+  atha naivedyārpaṇe vijñaptiḥ
+  atha śrī-mathurā-mahimā
+  atha śrī-vṛndāṭavī-vandanam
+  atha śrī-nanda-praṇāmaḥ
+  atha śrī-yaśodāvandanam
+  atha śrī-kṛṣṇaśaiśavam
+  atha śaiśave tāruṇyam
+  atha gavya-haraṇam
+  atha hareḥ svapnāyitam
+  atha pitror vismāpana-śikṣaṇādi
+  atha gorakṣādilīlā
+  atha gopīnāṁ premotkarṣaḥ
+  atha gopībhiḥ saha līlā
+  tāsu kṛṣṇasya bhāvaḥ
+  śrī-kṛṣṇasya prathama-darśane rādhā-praśnaḥ
+  sakhyā uttaram
+  śrī-rādhāyāḥ pūrva-rāgaḥ
+  athānya-catura-sakhī-vitarkaḥ
+  atha rādhāṁ prati praśnaḥ
+  atha rādhāṁ prati sakhī-narmāśvāsaḥ
+  kṛṣṇaṁ prati rādhānurāga-kathanam
+  rādhāṁ prati kṛṣṇānurāga-kathanam
+  atha rādhābhisāraḥ
+  rādhāṁ prati sakhī-vākyam
+  atha krīḍā
+  atha krīḍānantaraṁ tatra jānatīnāṁ sakhīnāṁ narmoktiḥ
+  atha mugdha-bāla-vākyam
+  atha rādhayā saha dināntare keliḥ tatra sakhī-vākyam
+  atha tasyāḥ sākūta-vākyam
+  atha sakhī-narma
+  parīkṣaṇa-kāriṇīṁ sakhīṁ prati rādhā-vākyam
+  atha vāsaka-sajjā
+  athotkaṇṭhitā
+  atha vipralabdhā
+  atha khaṇḍitā
+  tasyā vākyam
+  khaṇḍanāpta-nirvedāyās tasyā vākyam
+  atha māninī
+  niṣkrāmati kṛṣṇe sakhī-vākyam
+  kṛṣṇa-dūtī-vākyam
+  dūtīṁ prati rādhā-vākyam
+  atha kalahāntaritā
+  atha karkaśa-sakhī-vākyam
+  tāṁ prati rādhā-vākyam
+  atha sakhyāḥ sābhyusūyā-vākyam
+  atha kṣubhita-rādhikoktiḥ
+  mānaja-viraheṇa dhyāyantīṁ tāṁ prati kasyāścid vākyam
+  taṁ prati rādhā-vākyam
+  atha kṛṣṇa-virahaḥ
+  atha rādhā-prasādanam
+  atha dināntara-vārtā
+  tatra yamunā-tīre gatayā rādhayā saha saṁkathā
+  tatra rādhā-vākyam
+  atha svādhīna-bhartṛkā
+  krīḍānantaraṁ kṛṣṇasya svapnāyitam
+  atha vaṁśī-cauryam
+  tāṁ prati rādhā-vākyam
+  atha sāyaṁ harer vrajāgamanam
+  tatra kasyāścid uktiḥ
+  tatraiva rādhāyāḥ saubhāgyam
+  atha govardhanoddharaṇam
+  atha nau-krīḍā
+  atha rādhayā saha harer vākovākyam
+  atha rāsaḥ
+  śrī-kṛṣṇa-vākyam
+  atha vrajadevīnām uttaram
+  kṛṣṇāntardhāne tāsāṁ praśnaḥ
+  rādhā-sakhī-vākyam
+  tatra khecarāṇām uktiḥ
+  atha jala-krīḍā
+  rādhāsakhīṁ prati candrāvalī-sakhyāḥ sāsūya-vākyam
+  rādhā-sakhyāḥ sākūta-vākyam
+  candrāvalīṁ prati sakhī-vākyam
+  tāṁ prati kasyāścid uktiḥ
+  tad-bhartāraṁ prati sakhī-vākhyam
+  candrāvalīṁ prati tasyā vākyam
+  atha nitya-līlā
+  vṛndāvane mukundasya nitya-līlā virājate
+  tābhir nitya-vihāram eva tanute vṛndāvane mādhavo
+  goṣṭhāmbhojamukhībhir itya bhi manāk proce priyāyai haraḥ
+  līlāratna-rahasyatā vrajapater bhūyasy aho paśya yat
+  tathā hi pādme pārvatyai vyājahāra haro rahaḥ
+  atha bhāvini harer mathurā-prasthāne rādhā-sakhī-vākyam
+  harer mathurā-praveśe
+  tatra pura-strī-vākyam
+  mathurāyāṁ yaśodā-smṛtyā kṛṣṇa-vākyam
+  atha śrī-rādhā-smṛtyā harer vākyam
+  uddhavaṁ prati harer vākyam
+  uddhavena rādhāyāṁ hareḥ sandeśaḥ
+  vṛndāvanaṁ gacchata uddhavasya vākyam
+  vrajadevīkulaṁ praty uddhava-vākyam
+  uddhave dṛṣṭe sakhīṁ prati rādhā-vākyam
+  śrī-rādhāṁ prati uddhava-vākyam
+  uddhavaṁ prati rādhā-sakhī-vākyam
+  rādhā-sakhyā eva kṛṣṇe sandeśaḥ
+  rādhāsakhyā eva kṛṣṇe sandeśaḥ
+  athāsyā eva spraṇayerṣyaṁ jalpitam
+  atha vrajadevīnāṁ sotprāsaḥ sandeśaḥ
+  atha yathārtha-sandeśaḥ
+  atha dvāravatīsthasya harer virahaḥ
+  atha vṛndāvanādhīśvarī-viraha-gītam
+  atha vraja-devīnāṁ sandeśaḥ
+  mudāmānaṁ prati śrī-dvārakeśvara-vacanam
+  sva-gṛhādikaṁ dṛṣṭvā tasya vacanam
+  atha kurukṣetre śrī-vṛndāvanādhīśvara-ceṣṭitam
+  atha rahasy anunayantaṁ kṛṣṇaṁ prati
+  samāptau maṅgalācaraṇam
+  iti śrī-mad-rūpa-gosvāmi-samāhṛtā padyāvalī samāptā
+  Extra verses:
