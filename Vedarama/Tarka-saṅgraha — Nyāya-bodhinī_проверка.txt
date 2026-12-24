@@ -1,0 +1,21 @@
+Книга: Tarka-saṅgraha — Nyāya-bodhinī
+Адрес: https://vedarama.com/st/books/tarka-sangraha-nyaya-bodhini-fragments
+Страниц сайта: 9; заголовков: 10; текстов: 0; картинок: 0
+Глав по MCP: 4
+Букв в исходнике: 24314; в .md: 24314
+Первый заголовок: Tarka-saṅgraha — Nyāya-bodhinī
+Последний заголовок: svārthānumānam
+
+ЗАМЕЧАНИЙ НЕТ.
+
+Оглавление выгрузки:
+Tarka-saṅgraha — Nyāya-bodhinī
+  Tarka-saṅgraha — Nyāya-bodhinī
+  tarka-saṅgrahaḥ
+  maṅgalācaraṇam
+  uddeśa-prakaraṇam
+  atha lakṣaṇa-prakaraṇam
+  atha guṇa-nirūpaṇam
+  atha pratyakṣa-paricchedaḥ
+  athānumāna-paricchedaḥ
+  svārthānumānam
