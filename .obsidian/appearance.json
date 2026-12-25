@@ -2,5 +2,6 @@
   "enabledCssSnippets": [
     "vedarama-book"
   ],
-  "showRibbon": true
+  "showRibbon": true,
+  "textFontFamily": "Noto Serif"
 }
